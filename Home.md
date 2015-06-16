@@ -1,1 +1,1 @@
-Welcome to the joomla_convead wiki!
+* [Контакты разработчика](https://github.com/Convead/joomla_convead/wiki/%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D1%8B-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0)
