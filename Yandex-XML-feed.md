@@ -1,1 +1,0 @@
-http://dostrog.ru/doyandexmetrika/
