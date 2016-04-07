@@ -1,0 +1,1 @@
+Скрипт для VirtueMart 2, 3: http://joomlaforum.ru/index.php/topic,198852.0.html
